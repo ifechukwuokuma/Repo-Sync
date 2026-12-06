@@ -2,7 +2,7 @@
 
 ## Demo
 
-![Demo: pushing to GitHub and the project appearing on the portfolio](./demo.gif)
+ ![Demo: pushing to GitHub and the project appearing on the portfolio](./repo-sync-screenshot.jpg)
 
 *Replace `demo.gif` with your own recording, e.g. screen-record a push, then the card appearing.*
 
